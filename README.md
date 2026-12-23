@@ -1,4 +1,4 @@
-# Celery: Smart Cooking Assistant
+# A Smart Cooking Pot Using IoT, AI and Sensor Fusion for State-Based Cooking Assistance
 
 A prototype that combines AI, IoT and sensor fusion to guide you through a recipe step by step, using live weight and temperature readings.
 
