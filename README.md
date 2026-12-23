@@ -25,11 +25,10 @@ The ESP32 reads the sensors. The app processes the readings with its own logic, 
 | Component | Purpose |
 |---|---|
 | ESP32-WROOM-32 dev board | Microcontroller |
-| 1 kg load cell + HX711 | Ingredient weighing (separate scale unit) |
+| 5 kg load cell + HX711 | Ingredient weighing (separate scale unit) |
 | HT-NTC100K thermistor + 4.7 kΩ resistor | Temperature sensing |
 | Buzzer | Critical alerts |
 | LCD display (I2C) | Local readout |
-| Cooking vessel | Pot for the demo |
 
 ### Pin connections
 
@@ -38,8 +37,6 @@ The ESP32 reads the sensors. The app processes the readings with its own logic, 
 | HX711 DT | GPIO32 |
 | HX711 SCK | GPIO33 |
 | Buzzer | GPIO25 |
-| LCD SDA | GPIO26 |
-| LCD SCL | GPIO27 |
 | Thermistor (voltage divider) | GPIO34 |
 
 Thermistor divider: `3V3 → 4.7 kΩ → GPIO34 → thermistor → GND`
