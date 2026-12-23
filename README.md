@@ -84,6 +84,16 @@ npm run dev      # use `npm start` if built with Create React App
 3. Weigh each ingredient when asked.
 4. Follow the steps and respond to alerts.
 
+## Diagrams
+
+<img width="840" height="714" alt="image" src="https://github.com/user-attachments/assets/ee2e1ef6-f983-4755-a377-ef117e55edc6" />
+
+<img width="1052" height="1474" alt="image" src="https://github.com/user-attachments/assets/e6e51bd7-ac9a-49ba-832e-d863098cb543" />
+
+<img width="1051" height="376" alt="image" src="https://github.com/user-attachments/assets/f885f12b-a4e2-4495-819a-a99423acc535" />
+
+<img width="1020" height="568" alt="image" src="https://github.com/user-attachments/assets/41c3f99f-faf0-485a-aa55-a43fd4edde40" />
+
 ## Future work
 
 - Steam or humidity sensing
@@ -93,7 +103,19 @@ npm run dev      # use `npm start` if built with Create React App
 
 This is a prototype. Never leave a lit stove unattended.
 
-## Team
+## Screenshots
 
-- <Your name>, <role>
+<img width="1043" height="494" alt="image" src="https://github.com/user-attachments/assets/5eb43328-4104-4058-bfac-6a780bf482fc" />
+
+<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/5e328144-ce41-4812-a36a-2c9dd5d1615c" />
+
+<img width="567" height="494" alt="image" src="https://github.com/user-attachments/assets/9571749f-a002-41e4-be95-fd1775d87455" />
+
+<img width="840" height="684" alt="image" src="https://github.com/user-attachments/assets/fb23d023-711d-43d7-a2a1-234ac05733dd" />
+
+
+## Prepared by
+
+- Naveen Jaisanker
+- 212224110039
 - Saveetha Engineering College
