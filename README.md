@@ -1,2 +1,99 @@
-# A-Smart-Cooking-Pot-Using-IoT-AI-and-Sensor-Fusion-for-State-Based-Cooking-Assistance
-A smart cooking pot prototype that combines IoT sensing, AI suggestions and sensor fusion to guide users step by step. It tracks ingredient weight and temperature, identifies the cooking state and raises alerts while the user stays in control.
+# Celery: Smart Cooking Assistant
+
+A prototype that combines AI, IoT and sensor fusion to guide you through a recipe step by step, using live weight and temperature readings.
+
+> **Status:** prototype in development. It has not yet been tested with users.
+
+## Features
+
+- Step-by-step instructions with start, pause, resume and complete controls
+- Ingredient checklist with selectable alternatives (essential ingredients are locked)
+- Weight check: a step advances only when the measured weight is correct
+- Temperature monitoring
+- Per-step timer that signals when to switch off the stove
+- Normal, attention and critical status levels, with buzzer and on-screen alerts
+- Nutritional analysis
+- AI suggestions for recipes, alternatives, nutrition and tips
+- Built-in demo recipe (Vegetable Upma) that works without AI
+
+## How it works
+
+The ESP32 reads the sensors. The app processes the readings with its own logic, using the limits defined for each ingredient and step. AI is used only for suggestions. The user stays in control of the stove.
+
+## Hardware
+
+| Component | Purpose |
+|---|---|
+| ESP32-WROOM-32 dev board | Microcontroller |
+| 1 kg load cell + HX711 | Ingredient weighing (separate scale unit) |
+| HT-NTC100K thermistor + 4.7 kΩ resistor | Temperature sensing |
+| Buzzer | Critical alerts |
+| LCD display (I2C) | Local readout |
+| Cooking vessel | Pot for the demo |
+
+### Pin connections
+
+| Signal | ESP32 pin |
+|---|---|
+| HX711 DT | GPIO32 |
+| HX711 SCK | GPIO33 |
+| Buzzer | GPIO25 |
+| LCD SDA | GPIO26 |
+| LCD SCL | GPIO27 |
+| Thermistor (voltage divider) | GPIO34 |
+
+Thermistor divider: `3V3 → 4.7 kΩ → GPIO34 → thermistor → GND`
+
+## Software
+
+- **Web app:** React
+- **Firmware:** ESP32 (Arduino)
+
+## Project structure
+
+```
+celery/
+├── app/          # React web app
+├── firmware/     # ESP32 sketch
+├── docs/         # Circuit diagram, photos, screenshots
+└── README.md
+```
+
+## Getting started
+
+### Web app
+
+```bash
+git clone https://github.com/<your-username>/celery.git
+cd celery/app
+npm install
+npm run dev      # use `npm start` if built with Create React App
+```
+
+### Firmware
+
+1. Open the sketch in `firmware/` using the Arduino IDE.
+2. Install the ESP32 board package and the HX711 and LCD libraries.
+3. Select **ESP32 Dev Module**, choose the port and upload.
+4. Calibrate the load cell with a known weight.
+
+## Usage
+
+1. Pick a recipe.
+2. Tick the ingredients you have and choose alternatives if needed.
+3. Weigh each ingredient when asked.
+4. Follow the steps and respond to alerts.
+
+## Future work
+
+- Steam or humidity sensing
+- User evaluation of the prototype
+
+## Safety
+
+This is a prototype. Never leave a lit stove unattended.
+
+## Team
+
+- <Your name>, <role>
+- Saveetha Engineering College
