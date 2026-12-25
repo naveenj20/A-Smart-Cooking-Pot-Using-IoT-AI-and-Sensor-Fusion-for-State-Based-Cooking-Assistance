@@ -2,7 +2,6 @@
 
 A prototype that combines AI, IoT and sensor fusion to guide you through a recipe step by step, using live weight and temperature readings.
 
-> **Status:** prototype in development. It has not yet been tested with users.
 
 ## Features
 
