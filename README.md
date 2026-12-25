@@ -27,7 +27,6 @@ The ESP32 reads the sensors. The app processes the readings with its own logic, 
 | 5 kg load cell + HX711 | Ingredient weighing (separate scale unit) |
 | HT-NTC100K thermistor + 4.7 kΩ resistor | Temperature sensing |
 | Buzzer | Critical alerts |
-| LCD display (I2C) | Local readout |
 
 ### Pin connections
 
