@@ -128,5 +128,6 @@ This is a prototype. Never leave a lit stove unattended.
 ## Prepared by
 
 - Naveen Jaisanker
+- CSE (IoT)
 - 212224110039
 - Saveetha Engineering College
