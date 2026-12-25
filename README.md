@@ -125,6 +125,10 @@ This is a prototype. Never leave a lit stove unattended.
 <img width="840" height="684" alt="image" src="https://github.com/user-attachments/assets/fb23d023-711d-43d7-a2a1-234ac05733dd" />
 
 
+# Video Demo
+
+https://youtu.be/WLgVBbgS0KI
+
 ## Prepared by
 
 - Naveen Jaisanker
