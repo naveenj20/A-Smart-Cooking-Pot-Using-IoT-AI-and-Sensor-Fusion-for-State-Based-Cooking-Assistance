@@ -91,6 +91,11 @@ npm run dev      # use `npm start` if built with Create React App
 
 <img width="1020" height="568" alt="image" src="https://github.com/user-attachments/assets/41c3f99f-faf0-485a-aa55-a43fd4edde40" />
 
+<img width="1325" height="1178" alt="classdiagram" src="https://github.com/user-attachments/assets/2e9fd8b5-ec10-4fa2-9270-bafd81542199" />
+
+<img width="1347" height="1159" alt="usecasedi" src="https://github.com/user-attachments/assets/4d69ac16-273d-4f55-ba21-fc6e364738bb" />
+
+
 ## Future work
 
 - Steam or humidity sensing
@@ -99,6 +104,11 @@ npm run dev      # use `npm start` if built with Create React App
 ## Safety
 
 This is a prototype. Never leave a lit stove unattended.
+
+# Unit Tests
+
+<img width="1045" height="747" alt="Screenshot 2026-12-25 183155" src="https://github.com/user-attachments/assets/91749c6c-16b6-4afe-bf8a-e77b9d7de9fb" />
+
 
 ## Screenshots
 
