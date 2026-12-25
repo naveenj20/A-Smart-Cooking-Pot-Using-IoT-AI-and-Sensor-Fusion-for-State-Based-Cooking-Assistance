@@ -81,15 +81,21 @@ npm run dev      # use `npm start` if built with Create React App
 
 ## Diagrams
 
+Architecture Diagram
 <img width="840" height="714" alt="image" src="https://github.com/user-attachments/assets/ee2e1ef6-f983-4755-a377-ef117e55edc6" />
 
+Sequence Diagram
 <img width="1052" height="1474" alt="image" src="https://github.com/user-attachments/assets/e6e51bd7-ac9a-49ba-832e-d863098cb543" />
 
+Flow Diagram
 <img width="1051" height="376" alt="image" src="https://github.com/user-attachments/assets/f885f12b-a4e2-4495-819a-a99423acc535" />
+
 
 <img width="1020" height="568" alt="image" src="https://github.com/user-attachments/assets/41c3f99f-faf0-485a-aa55-a43fd4edde40" />
 
+
 <img width="1325" height="1178" alt="classdiagram" src="https://github.com/user-attachments/assets/2e9fd8b5-ec10-4fa2-9270-bafd81542199" />
+
 
 <img width="1347" height="1159" alt="usecasedi" src="https://github.com/user-attachments/assets/4d69ac16-273d-4f55-ba21-fc6e364738bb" />
 
